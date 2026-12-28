@@ -107,7 +107,9 @@ export default function App() {
   return (
     <div className="page">
       <header className="masthead">
-        <a href="https://megistos.ch/">Maximilian Hubrath</a>
+        <a href="https://megistos.ch/" data-umami-event="Open portfolio">
+          Maximilian Hubrath
+        </a>
         <span>Contract extractor</span>
       </header>
 
@@ -225,7 +227,14 @@ export default function App() {
                 return (
                   <li key={field.name} className={`term${isSelected ? ' term--selected' : ''}`}>
                     {field.page !== null ? (
-                      <button type="button" className="term-head" aria-pressed={isSelected} onClick={() => showTerm(field)}>
+                      <button
+                        type="button"
+                        className="term-head"
+                        aria-pressed={isSelected}
+                        data-umami-event="Select term"
+                        data-umami-event-term={field.name}
+                        onClick={() => showTerm(field)}
+                      >
                         {body}
                       </button>
                     ) : (
@@ -262,8 +271,11 @@ export default function App() {
           <a href="https://www.atticusprojectai.org/cuad">atticusprojectai.org/cuad</a>. Source filings: SEC EDGAR.
         </p>
         {result && <p>Extracted with {result.model}, one run per contract.</p>}
+        <p>Visits are counted anonymously, without cookies.</p>
         <p>
-          Source of the extractor: <a href="https://github.com/Skip-SBT/fides">github.com/Skip-SBT/fides</a>
+          Source of the extractor: <a href="https://github.com/Skip-SBT/fides" data-umami-event="Open source repo">
+            github.com/Skip-SBT/fides
+          </a>
         </p>
       </footer>
     </div>
