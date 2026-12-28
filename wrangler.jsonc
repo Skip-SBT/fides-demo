@@ -1,0 +1,8 @@
+{
+    "$schema": "https://json.schemastore.org/wrangler.json",
+    "name": "fides-demo",
+    "compatibility_date": "2024-09-23",
+    "assets": {
+        "directory": "./dist"
+    }
+}

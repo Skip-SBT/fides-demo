@@ -1,0 +1,30 @@
+{
+  "file": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.pdf",
+  "model": "gemini-helium",
+  "fields": [
+    {
+      "name": "parties",
+      "found": true,
+      "value": "Vayyar Imaging Ltd. and Inde Living Holdings, Inc.",
+      "quote": "This Walabot-HOME Reseller Agreement (“Agreement”) is made and entered into as of this 31 day of July 2019 (“Effective Date”) by and between Vayyar Imaging Ltd., having its principal place of business at 3 Avraham Giron St., POB. 325, Yehud 5621717, Israel (“Supplier”), and Inde Living Holdings, Inc., having its principal place of business at 1462 Rudder Lane, Knoxville, TN 37919 (“Reseller”).",
+      "page": 1,
+      "level": "normalised"
+    },
+    {
+      "name": "governing_law",
+      "found": true,
+      "value": "State of New York",
+      "quote": "This Agreement shall be governed by the laws of the State of New York",
+      "page": 4,
+      "level": "exact"
+    },
+    {
+      "name": "notice_to_terminate_renewal",
+      "found": true,
+      "value": "3 months",
+      "quote": "Thereafter, this Agreement shall automatically be renewed for successive 1-year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”). Following the Initial Term, either Party may terminate this Agreement without cause upon written notice to the other Party of at least 3 months.",
+      "page": 3,
+      "level": "normalised"
+    }
+  ]
+}
